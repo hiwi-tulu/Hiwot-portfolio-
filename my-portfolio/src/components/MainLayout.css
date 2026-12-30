@@ -1,0 +1,44 @@
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 88% 0%, rgba(30, 64, 175, 0.06), transparent 27%),
+    var(--color-page);
+}
+
+.main-column {
+  min-width: 0;
+  min-height: 100vh;
+  margin-left: 264px;
+}
+
+.main-content {
+  min-width: 0;
+  padding: 37px 38px 48px;
+}
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .main-column {
+    margin-left: 226px;
+  }
+
+  .main-content {
+    padding: 31px 28px 40px;
+  }
+}
+
+@media (max-width: 760px) {
+  .main-column {
+    margin-left: 0;
+  }
+
+  .main-content {
+    padding: 25px 19px 38px;
+  }
+}
+
+@media (max-width: 380px) {
+  .main-content {
+    padding-right: 13px;
+    padding-left: 13px;
+  }
+}

@@ -1,0 +1,145 @@
+.skill-card {
+  display: flex;
+  min-width: 0;
+  min-height: 194px;
+  flex-direction: column;
+  padding: 18px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(17, 24, 39, 0.97), rgba(17, 24, 39, 0.76));
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(96, 165, 250, 0.34);
+  background: linear-gradient(145deg, #141f31, #111827);
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.skill-brand-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border: 1px solid rgba(96, 165, 250, 0.17);
+  border-radius: 12px;
+  background: rgba(59, 130, 246, 0.1);
+  color: #93c5fd;
+  font-size: 1.25rem;
+}
+
+.skill-brand-javascript {
+  color: #facc15;
+}
+
+.skill-brand-python {
+  color: #60a5fa;
+}
+
+.skill-brand-html5 {
+  color: #fb923c;
+}
+
+.skill-brand-css {
+  color: #60a5fa;
+}
+
+.skill-brand-react {
+  color: #67e8f9;
+}
+
+.skill-brand-nodejs {
+  color: #86efac;
+}
+
+.skill-brand-express,
+.skill-brand-git {
+  color: #e2e8f0;
+}
+
+.skill-brand-postgresql {
+  color: #93c5fd;
+}
+
+.skill-brand-mongodb {
+  color: #4ade80;
+}
+
+.skill-brand-vscode {
+  color: #38bdf8;
+}
+
+.skill-brand-figma {
+  color: #f472b6;
+}
+
+.skill-sample-label {
+  padding: 5px 8px;
+  border: 1px solid rgba(251, 191, 36, 0.2);
+  border-radius: 6px;
+  background: rgba(251, 191, 36, 0.07);
+  color: #fcd34d;
+  font-size: 0.59rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.skill-name {
+  margin: 14px 0 6px;
+  color: #e8eef7;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.skill-description {
+  margin: 0;
+  color: #8f9db1;
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.skill-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 15px;
+}
+
+.skill-category-label {
+  overflow: hidden;
+  color: #718198;
+  font-size: 0.62rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.skill-level {
+  flex: 0 0 auto;
+  color: #93c5fd;
+  font-size: 0.63rem;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .skill-card {
+    min-height: 175px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-card {
+    transition-duration: 0.01ms;
+  }
+}

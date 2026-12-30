@@ -1,0 +1,37 @@
+.section-title-block {
+  margin: 32px 0 0;
+}
+
+.section-heading {
+  margin: 7px 0 0;
+  color: #e8eef7;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.section-description {
+  margin: 6px 0 0;
+  color: #8f9db1;
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.empty-section .section-title-block {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .section-title-block {
+    margin-top: 27px;
+  }
+
+  .section-heading {
+    font-size: 1.12rem;
+  }
+
+  .section-description {
+    font-size: 0.76rem;
+  }
+}

@@ -1,0 +1,324 @@
+.project-modal-backdrop {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(2, 6, 23, 0.76);
+  backdrop-filter: blur(5px);
+}
+
+.project-details-modal {
+  display: flex;
+  width: min(100%, 760px);
+  max-height: min(88vh, 900px);
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  background: #101827;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.48);
+  color: var(--color-text);
+}
+
+.project-modal-header {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 21px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background: rgba(17, 24, 39, 0.9);
+}
+
+.project-modal-eyebrow {
+  margin: 0;
+  color: #60a5fa;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.project-modal-header h2 {
+  margin: 7px 0 0;
+  color: #f1f5f9;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.project-modal-close {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  background: rgba(148, 163, 184, 0.06);
+  color: #b6c2d2;
+  cursor: pointer;
+  font-size: 1.05rem;
+}
+
+.project-modal-close:hover {
+  border-color: rgba(96, 165, 250, 0.35);
+  color: #eff6ff;
+}
+
+.project-modal-body {
+  overflow-y: auto;
+  padding: 22px 24px 25px;
+}
+
+.project-modal-summary > img,
+.project-modal-image-placeholder {
+  display: grid;
+  width: 100%;
+  height: 210px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 50% 40%, rgba(37, 99, 235, 0.2), transparent 48%),
+    #0d1423;
+  color: #8193ad;
+}
+
+.project-modal-summary > img {
+  object-fit: cover;
+}
+
+.project-modal-image-placeholder {
+  align-content: center;
+  gap: 8px;
+  font-size: 1.5rem;
+}
+
+.project-modal-image-placeholder span {
+  font-size: 0.7rem;
+}
+
+.project-modal-summary > p {
+  margin: 14px 0 11px;
+  color: #a5b2c4;
+  font-size: 0.78rem;
+  line-height: 1.7;
+}
+
+.project-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-modal-meta .project-status.status-not-set {
+  border-color: rgba(251, 191, 36, 0.18);
+  background: rgba(251, 191, 36, 0.06);
+  color: #fcd34d;
+}
+
+.project-modal-meta .project-status.status-not-set > span {
+  background: #fbbf24;
+}
+
+.project-modal-meta .project-status.status-in-progress {
+  border-color: rgba(96, 165, 250, 0.2);
+  background: rgba(59, 130, 246, 0.08);
+  color: #93c5fd;
+}
+
+.project-modal-meta .project-status.status-in-progress > span {
+  background: #60a5fa;
+}
+
+.project-detail-block {
+  margin-top: 22px;
+}
+
+.project-detail-block h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 9px;
+  color: #e5edf8;
+  font-family: var(--font-display);
+  font-size: 0.83rem;
+  font-weight: 700;
+}
+
+.project-detail-block h3 svg {
+  color: #75aaff;
+  font-size: 0.94rem;
+}
+
+.project-detail-block > p {
+  margin: 0;
+  color: #98a7bb;
+  font-size: 0.73rem;
+  line-height: 1.7;
+}
+
+.project-objective-list {
+  display: grid;
+  gap: 7px;
+  margin: 10px 0 0;
+  padding-left: 18px;
+  color: #98a7bb;
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.project-feature-note {
+  margin-bottom: 10px !important;
+}
+
+.project-feature-list {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 8px;
+  background: rgba(148, 163, 184, 0.035);
+  color: #c1ccda;
+  font-size: 0.69rem;
+  line-height: 1.5;
+}
+
+.feature-state {
+  flex: 0 0 auto;
+  color: #fcd34d;
+  font-size: 0.61rem;
+  text-align: right;
+}
+
+.feature-state-implemented {
+  color: #6ee7b7;
+}
+
+.feature-state-in-progress {
+  color: #93c5fd;
+}
+
+.feature-state-planned {
+  color: #c4b5fd;
+}
+
+.project-screenshot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.project-screenshot-grid figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid var(--color-border);
+  border-radius: 9px;
+  background: rgba(148, 163, 184, 0.04);
+}
+
+.project-screenshot-grid img {
+  display: block;
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+}
+
+.project-screenshot-grid figcaption {
+  padding: 8px 10px;
+  color: #8f9db1;
+  font-size: 0.65rem;
+}
+
+.project-modal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 24px;
+  padding-top: 17px;
+  border-top: 1px solid var(--color-border);
+}
+
+.project-modal-links a {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 11px;
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  border-radius: 8px;
+  background: rgba(37, 99, 235, 0.11);
+  color: #bfdbfe;
+  font-size: 0.67rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.project-modal-links a:hover {
+  border-color: rgba(96, 165, 250, 0.5);
+  background: rgba(37, 99, 235, 0.19);
+}
+
+.project-modal-link-unavailable {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #7c8ba1;
+  font-size: 0.68rem;
+}
+
+@media (max-width: 600px) {
+  .project-modal-backdrop {
+    align-items: end;
+    padding: 0;
+  }
+
+  .project-details-modal {
+    width: 100%;
+    max-height: 92vh;
+    border-radius: 17px 17px 0 0;
+  }
+
+  .project-modal-header {
+    padding: 17px 18px;
+  }
+
+  .project-modal-header h2 {
+    font-size: 0.98rem;
+  }
+
+  .project-modal-body {
+    padding: 17px 18px 22px;
+  }
+
+  .project-modal-summary > img,
+  .project-modal-image-placeholder {
+    height: 175px;
+  }
+
+  .project-feature-list li {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .feature-state {
+    text-align: left;
+  }
+}

@@ -1,0 +1,104 @@
+.dashboard-card {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 15px;
+  background: linear-gradient(145deg, rgba(17, 24, 39, 0.98), rgba(17, 24, 39, 0.78));
+  cursor: pointer;
+  text-align: left;
+  transition: transform 170ms ease, border-color 170ms ease, background 170ms ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(96, 165, 250, 0.32);
+  background: linear-gradient(145deg, #141f31, #111827);
+}
+
+.card-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  margin-bottom: 17px;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font-size: 1.08rem;
+}
+
+.card-icon-violet {
+  border-color: rgba(167, 139, 250, 0.18);
+  background: rgba(139, 92, 246, 0.12);
+  color: #c4b5fd;
+}
+
+.card-icon-blue {
+  border-color: rgba(96, 165, 250, 0.18);
+  background: rgba(59, 130, 246, 0.12);
+  color: #93c5fd;
+}
+
+.card-icon-teal {
+  border-color: rgba(45, 212, 191, 0.18);
+  background: rgba(20, 184, 166, 0.11);
+  color: #5eead4;
+}
+
+.card-title-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-title {
+  color: #e8eef7;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.card-arrow {
+  color: #728198;
+  font-size: 1.03rem;
+  transition: color 170ms ease, transform 170ms ease;
+}
+
+.dashboard-card:hover .card-arrow {
+  transform: translate(2px, -2px);
+  color: #60a5fa;
+}
+
+.card-description {
+  max-width: 280px;
+  margin-top: 7px;
+  color: #8f9db1;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.card-link-label {
+  margin-top: auto;
+  padding-top: 17px;
+  color: #60a5fa;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .dashboard-card {
+    min-height: 175px;
+    padding: 17px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-card,
+  .card-arrow {
+    transition-duration: 0.01ms;
+  }
+}

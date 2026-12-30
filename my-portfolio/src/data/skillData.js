@@ -1,0 +1,142 @@
+export const skillCategories = [
+  {
+    id: 'programming-languages',
+    label: 'Programming Languages',
+    description: 'Documented programming languages.',
+    icon: 'code',
+  },
+  {
+    id: 'frontend-development',
+    label: 'Frontend Development',
+    description: 'Documented web development technologies.',
+    icon: 'monitor',
+  },
+  {
+    id: 'database-management',
+    label: 'Databases',
+    description: 'Documented database technologies and management.',
+    icon: 'database',
+  },
+  {
+    id: 'networking',
+    label: 'Networking',
+    description: 'Documented networking protocols and addressing.',
+    icon: 'network',
+  },
+  {
+    id: 'other-skills',
+    label: 'Other Skills',
+    description: 'Additional documented Computer Science and software skills.',
+    icon: 'tool',
+  },
+]
+
+export const skills = [
+  {
+    id: 'python',
+    name: 'Python',
+    categoryId: 'programming-languages',
+    icon: 'python',
+    description: '',
+  },
+  {
+    id: 'java',
+    name: 'Java',
+    categoryId: 'programming-languages',
+    icon: 'java',
+    description: '',
+  },
+  {
+    id: 'cpp',
+    name: 'C++',
+    categoryId: 'programming-languages',
+    icon: 'cplusplus',
+    description: '',
+  },
+  {
+    id: 'html5',
+    name: 'HTML5',
+    categoryId: 'frontend-development',
+    icon: 'html5',
+    description: 'A web markup technology.',
+  },
+  {
+    id: 'css3',
+    name: 'CSS3',
+    categoryId: 'frontend-development',
+    icon: 'css',
+    description: 'A web styling technology.',
+  },
+  {
+    id: 'javascript',
+    name: 'JavaScript',
+    categoryId: 'frontend-development',
+    icon: 'javascript',
+    description: 'A web programming language.',
+  },
+  {
+    id: 'react',
+    name: 'React.js',
+    categoryId: 'frontend-development',
+    icon: 'react',
+    description: 'A frontend library.',
+  },
+  {
+    id: 'mongodb',
+    name: 'MongoDB',
+    categoryId: 'database-management',
+    icon: 'mongodb',
+    description: 'A database technology.',
+  },
+  {
+    id: 'mysql',
+    name: 'MySQL',
+    categoryId: 'database-management',
+    icon: 'mysql',
+    description: 'A database technology.',
+  },
+  {
+    id: 'postgresql',
+    name: 'PostgreSQL',
+    categoryId: 'database-management',
+    icon: 'postgresql',
+    description: 'A database technology.',
+  },
+  {
+    id: 'computer networks',
+    name: 'Computer Networks',
+    categoryId: 'networking',
+    icon: 'network',
+    description: 'network types, architectures, communication protocols, and data transmission',
+  },
+  {
+    id: 'TCP/IP',
+    name: 'TCP/IP',
+    categoryId: 'networking',
+    icon: 'network',
+    description: 'TCP/IP protocols, IP addressing, subnetting, and devices communication.',
+  },
+  {
+    id: 'Network Configuration',
+    name: 'Network Configuration',
+    categoryId: 'networking',
+    icon: 'network',
+    description: 'configuring network settings, assigning IP addresses, connecting devices, and troubleshooting common network connectivity issues.',
+  },
+  
+  {
+    id: 'microsoft-office',
+    name: 'Microsoft Office',
+    categoryId: 'other-skills',
+    icon: 'office',
+    description: 'A software suite documented in my technical skills.',
+  },
+  {
+    id: 'algorithms-data-structures',
+    name: 'Algorithms and Data Structures',
+    categoryId: 'other-skills',
+    icon: 'algorithms',
+    description: 'A Computer Science subject documented in my technical skills.',
+  },
+  
+]
